@@ -217,7 +217,7 @@ models/
 
 The machine learning models used in this service were trained using the following Kaggle notebook:
 
-**Model Training Notebook**: [Plant Disease Classification - Ratio Tests and Best Graphs](https://www.kaggle.com/code/cjd001/ratio-tests-and-best-graphs)
+**Model Training Kaggle Notebook**: [Plant Disease Classification](https://www.kaggle.com/code/cjd001/plant-disease-classification-mobilenet-v-cnn)
 
 This notebook contains the complete training pipeline, including:
 - Data preprocessing and augmentation
