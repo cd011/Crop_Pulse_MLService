@@ -1,0 +1,2 @@
+docker build -t plant-disease-classifier .
+docker run -p 8501:8501 -p 8000:8000 --name plant_disease_service_container plant-disease-classifier

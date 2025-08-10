@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pillow
+numpy
+requests
+python-multipart

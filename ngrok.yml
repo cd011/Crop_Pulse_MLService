@@ -1,0 +1,13 @@
+# ngrok configuration file for Plant Disease Detection Service
+# Copy this file to ~/.ngrok2/ngrok.yml (Linux/Mac) or %USERPROFILE%\.ngrok2\ngrok.yml (Windows)
+
+version: "2"
+authtoken: YOUR_AUTH_TOKEN_HERE
+
+tunnels:
+  plant-disease-api:
+    addr: 8000
+    proto: http
+    subdomain: plant-disease-api  # Only available with paid plans
+    inspect: true
+    bind_tls: true

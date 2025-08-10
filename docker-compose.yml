@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  plant-disease-service:
+    build: .
+    container_name: plant_disease_service_container
+    ports:
+      - "8501:8501"  # TensorFlow Serving gRPC
+      - "8502:8502"  # TensorFlow Serving HTTP
+      - "8000:8000"  # FastAPI
+    volumes:
+      - ./models:/models
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/docs"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
